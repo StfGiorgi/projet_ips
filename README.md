@@ -9,5 +9,21 @@ Licence : Licence Ouverte 2.0
 Fichiers à copier dans le dossier projet_ips\data
 
 # Installer
+Depuis le dossier du projet ouvert dans VS Code :
 
-## Lancer
+```bash
+uv venv
+uv pip install -r requirements.txt
+```
+
+## les données
+
+```bash
+uv run python main.py
+
+la sortie : 
+Niveaux : 2
+     niveau  etablissements  ips_moyen  ips_min  ips_max
+0  collèges             173      110.8     69.1    154.1
+1    lycées             115      112.1     69.6    153.3
+```
