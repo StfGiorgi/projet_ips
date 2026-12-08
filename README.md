@@ -24,16 +24,16 @@ uv run python main.py
 
 la sortie : 
 Niveaux : 2
-     niveau  etablissements  ips_moyen  ips_min  ips_max
-0  collèges             173      110.8     69.1    154.1
-1    lycées             115      112.1     69.6    153.3
+     niveau  etablissements  ips_moyen  ips_median  ips_min  ips_max
+0  collèges             173      110.8       110.5     69.1    154.1
+1    lycées             115      112.1       114.7     69.6    153.3
 ```
 
 ## Résultats
 
-niveau,etablissements,ips_moyen,ips_min,ips_max
-collèges,173,110.8,69.1,154.1
-lycées,115,112.1,69.6,153.3
+niveau,etablissements,ips_moyen,ips_median,ips_min,ips_max
+collèges,173,110.8,110.5,69.1,154.1
+lycées,115,112.1,114.7,69.6,153.3
 
 Le niveau IPS max est équivalent dans les 2 types d'établissements alors qu'il y a moins de lycées.
 Le niveau social des lycéens est supérieur aux collégiens
